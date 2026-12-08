@@ -1,6 +1,12 @@
 [
   {
     "tipo": "giornaliero",
+    "data": "2026-12-08",
+    "titolo": "Report giornaliero · 08/12/2026",
+    "url": "macro_20261208.html"
+  },
+  {
+    "tipo": "giornaliero",
     "data": "2026-12-07",
     "titolo": "Report giornaliero · 07/12/2026",
     "url": "macro_20261207.html"
