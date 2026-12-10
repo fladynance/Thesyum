@@ -1,1181 +1,5 @@
 [
  {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Japan factory PMI slips to 53.3, a seven-month low, as cost pressures pick up",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/japan-factory-pmi-slips-to-53-3-a-seven-month-low-as-cost-pressures-pick-up/"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Japan weighs ¥5,000 annual payment for low-income workers under new benefit plan",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/japan-weighs-5-000-annual-payment-for-low-income-workers-under-new-benefit-plan/"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "US clocks fall back: Wall Street opens an hour later for traders in Asia and Europe",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/us-clocks-fall-back-wall-street-opens-an-hour-later-for-traders-in-asia-and-europe/"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Australia’s factory PMI stuck at 49.6 as new orders drop at fastest pace since 2024",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/australia-s-factory-pmi-stuck-at-49-6-as-new-orders-drop-at-fastest-pace-since-2024/"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Trump says US and Canada have ‘concept’ of a deal, two days before midterms",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/trump-says-us-and-canada-have-concept-of-a-deal-two-days-before-midterms/"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Economic and event calendar in Asia Monday, November 2, 2026 - another China PMI",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/economic-and-event-calendar-in-asia-monday-november-2-2026-another-china-pmi/"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "China’s factory and services PMI gauges both drop below 50 as fourth quarter starts on a weak note",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/china-s-factory-and-services-pmi-gauges-both-drop-below-50-as-fourth-quarter-starts-on-a-weak-note/"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "European Indexes Open Mostly Lower as Healthcare Stocks Slide",
-  "fonte": "WSJ Markets",
-  "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-9-dragged-by-bank-tech-stocks-a63f180d?mod=rss_markets_main"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "BOE Expected to Join Peers in Raising Key Rate",
-  "fonte": "WSJ Markets",
-  "url": "https://www.wsj.com/economy/central-banking/boe-expected-to-join-peers-in-raising-key-rate-62a61c5b?mod=rss_markets_main"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Borsa: Europa positiva alla vigilia del voto negli Usa, Milano +0,5%",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/02/borsa-europa-positiva-alla-vigilia-del-voto-negli-usa-milano_0c781796-a734-4103-a850-dce6476e3bc1.html"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "David Knibbe nuovo amministratore delegato di Euronext dal maggio del 2027",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/02/david-knibbe-nuovo-amministratore-delegato-di-euronext-dal-maggio-del-2027_3d988270-f7d7-4568-ab12-219f86965ab6.html"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Lollobrigida: dal 4 novembre 500 euro a oltre 1 milione di famiglie",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/02/lollobrigida-dal-4-novembre-500-euro-a-oltre-1-milione-di-famiglie_274f51fa-e7f2-40a6-8ef3-3a999c0339a9.html"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Borsa: Europa debole in apertura, Parigi -0,13%, Londra -0,36%",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/02/borsa-europa-debole-in-apertura-parigi-013-londra-036_591eb8b1-853c-40d3-b65e-b75d52cb6d40.html"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Lo spread tra Btp e Bund tedeschi apre in calo sotto i 118 punti",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/02/lo-spread-tra-btp-e-bund-tedeschi-apre-in-calo-sotto-i-118-punti_fd37a164-dcb8-4266-807d-78cc9d001bdc.html"
- },
- {
-  "data": "2026-11-02",
-  "categoria": "valute_fx",
-  "titolo": "Euro in aumento, scambiato a 1,1187 dollari",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/02/euro-in-aumento-scambiato-a-11187-dollari_67c4891f-79be-42af-983d-a36ce7c69894.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Low storage buffers in Europe could prolong global gas market tightness well into 2027 - IEA - International Energy Agency",
-  "fonte": "IEA - International Energy Agency",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWFc3V1M0SmlsZnhqUk5IY2hfbUZicENFX2MyZFdnemJWSGdHdnRyOWNVZlZCQUdabG01MjZKQjhwUk84QWw4ZVVZdXF2cTg5VGhKYU5CdVFnTUp3cjZab29rOS1QLURyc3FDUWs4MTFsdkpoc2RjTGdSOEhxeDVkX1R1ajF2T0lKUFNoUWVld084VHBDSWZYRHA4RUlSamFZN2lPSUUtMXVGNXU5amRzYg?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "India's top gas importer sets eyes on US LNG under long-term deal with Qatar - Reuters",
-  "fonte": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDR6Y3AtYlRDaXB3UGZqWHd4b194NTg5UEhMYS1NYjVUQVktaHBoMW9ENmVFSVRUMmpSR184dC15TkZQRGdFODY5SHU3VkxxdHRDNmRQWkxheUYxMW9abjZGQ2pWbGpBNlpZTGtJTjd6emVHVFlwV1pabzlEa182RjhmamNibVU2OEd1V25YNE1NajhFOTdCSzIzWjhPRXhwZ0Z5OWdfZ2lFa3dYTTcyckFvWnBNTFlWZ3lqcTBuOFVyUQ?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "United Arab Emirates: TotalEnergies Signs a Five‑year Liquefied Natural Gas Supply Agreement with ADNOC Gas - Yahoo Finance UK",
-  "fonte": "Yahoo Finance UK",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM0wtQmxNdVF5V1BLMTJyX3ZPb3pHRXB2QUhHVkUxTXMtZkM2VnE5SE5LcFBlYk5pdmVoSHdHX3M1YnlMYkVsTzRuX2VocW5iMFFFM19iVFYyVXdrdkZWT1RPNTh1ZU5JbnhKNzZqRG5ySE5BVDltMUlBWm9saldGMXF2UzROYUlpLU1hVVJVR01UTWs?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "U.S. LNG Exports Near Record High as Europe Scrambles for Winter Supply - Crude Oil Prices Today | OilPrice.com",
-  "fonte": "Crude Oil Prices Today | OilPrice.com",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYl9BVlVTRHExS2k2ZXdPZlJDTi01eTBRRUwtRTV1U3NhQ2R6UG92U2RvU1FwSFVlcEpVUXc1Nl9vUUNUVmhaZTNoLTRETXE1RmJDZHpzSjZIMnpzV3A0c21MRnp4VERrTnZlVGN5SFNwUDdoM0pONzNpRDk5MFV0ZFNzVWM4TzNyMUVhMEg2eHdPS0ZhQk84S3RwV1RySWFlRUJxcU9oWWtZdjY1TU1GRk5nLTdEdmc3eDFZUWVha0laSjDSAcgBQVVfeXFMTl9PSTNIZlFtWEc3b1NWeFF1UC1ETWY2dDZPOTdXZzNRSHBpcUwzVFlPS0o1MjZrVHM3YkRMLUNuOHY5Uzhwa0xta0hUN1U5eUNkaTVDbk8tQXR0eFpXQ2h4SlZmdnFUamhFTENGeC1XcEZET2F4MmNLUGtRMEdrMHFDWGJUdGZGSUVJYkFITzlXZzh1a3hVTXA2amFlT1VIb1ZpYkd3bXpWZVNobEUtd1QyZmdCczY3MVhKaUFORlU4VzVzQXY3MGk?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "TotalEnergies, ADNOC Gas Sign Five-Year LNG Supply Deal - Offshore Engineer Magazine",
-  "fonte": "Offshore Engineer Magazine",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlROTllhbW5YOGRwV21xMWdLMjlia2hwREJpWUczVmxocjl2SktnYUstVmYxNERuS0dFZXVtNTVGMUhlVmZUU3BHemR3OWw1V1A4ZV8wckVxM2tNNHRXaFRvSEt1bDRGR1Y5RVVsdVJaWFlRUlk4WjB2aDJFb0t2eDdlMWJuZUtqVk9GS1hndklJMnprTTJCTHBGZEg?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Global LNG supply losses could reach 150 bcm by 2030 - IEA - Trend News Agency",
-  "fonte": "Trend News Agency",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43WjJqamxvQnl3ell4cTVCeWhvRXpEQ0R3SlpZU0gxWHZPbmo5eWNubHVZVXVHcDVzSU4tdzByNUVPd0RJVWZMemRQV0RNM3Nh?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Metlen signs LNG supply agreement with Shell - eKathimerini.com",
-  "fonte": "eKathimerini.com",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR3p2Z0dVM0JJM1MzeTZObzFzUDVzTFlnN3FxZzgtdGRmZldfUFhHZlBSRFJRTUZXaVpVcXYzekNaLU1ISzdoZnhCOWtRSGI0NWo1RHBKYXpRUjlmclRsalBKaFEyQ2tKbXl5U0VUNUFvTEJaTVJCOFNaT1F3YzM4NGJqdGREYWIwSzA5cktPYU8zakpQ?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "How a Little-Known Company Dominated the Persian Gulf Oil Trade - The New York Times",
-  "fonte": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcDM4ZTF2cFZ4VkNmb3kySnllZEs2Y1BWVE45dXA5V21UdjVvUVBUR3NLN1ZkLU02dFFlbmcwZVJfXzJrazAtY2NpWTI4X3dOTTdvblFsRXJoQUdqb2NrMDNzQnpnNlNBTEVreHlWd2dyQThwZENBZ3dsZk1fOHhkLUxtZVpQRk5lNUloQnR4VXNvX2gtc0hjekF1TTI?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Tankers defy sharp escalation of Iranian attacks to keep crude oil flowing through Strait of Hormuz - CNBC",
-  "fonte": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjZlVnBjQWc3TU0zdGE1QmhZOVdvZzhYSzZyci1hZE1scFJyY3hnaGUzSlpIZG1CcG5JVXhLQWxWaDRVS05UTUNYRkxSVEhGSW11SmhlMHBmM3FyZHhPWkJkeDJqS0ZDS2VsWWpRa3p6RFkyUTl5a0ZJYk90d1FvcVFsRdIBiAFBVV95cUxPV0ZFNlB2SnBqR1NCRWVlRTRmWkR0Z2ZyRmR6cUpPMjRtREFsb2RkRnBaTnRWVkVBRDM5QUJJa0lybXpRUzZQVFBnS3htaXdiTko3SzZJLUlUWDZacEpiSEJpdXlrVENkcjd5YVJZMTMwY05jR3BIbjROS00xMjVHQnh6Vmp4T0xG?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Shell Sells North West Shelf LNG Stake to Abu Dhabi's XRG for $1.45 Billion",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Sells-North-West-Shelf-LNG-Stake-to-Abu-Dhabis-XRG-for-145-Billion.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Saudi Aramco Profit Beats Expectations as Oil Prices Soar",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Aramco-Profit-Beats-Expectations-as-Oil-Prices-Soar.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "CVR Energy Nears $4 Billion Refinery Deal With Marathon",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/CVR-Energy-Nears-4-Billion-Refinery-Deal-With-Marathon.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Questions Mount Over Venezuela’s Biggest Oil Deal",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Energy/Crude-Oil/Questions-Mount-Over-Venezuelas-Biggest-Oil-Deal.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Germany Misses Gas Storage Target as Prices Soar",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Energy/Natural-Gas/Germany-Misses-Gas-Storage-Target-as-Prices-Soar.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Africa Launches Its Own Oil Bank as Western Lenders Retreat",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Energy/Energy-General/Africa-Launches-Its-Own-Oil-Bank-as-Western-Lenders-Retreat.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "4 Energy Stocks for Midterm Elections That Could Go Either Way",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Energy/Energy-General/4-Energy-Stocks-for-Midterm-Elections-That-Could-Go-Either-Way.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Rare Iranian Strike On Vessel Hundreds Of Miles From Strait Of Hormuz",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Energy/Energy-General/Rare-Iranian-Strike-On-Vessel-Hundreds-Of-Miles-From-Strait-Of-Hormuz.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "TotalEnergies Now Sees Oil Demand Peaking Between 2035 and 2040",
-  "fonte": "OilPrice",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Now-Sees-Oil-Demand-Peaking-Between-2035-and-2040.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Alternative-Fuel Ship Orders Up 57% in 2026 as LNG Continues to Dominate",
-  "fonte": "gCaptain",
-  "url": "https://gcaptain.com/alternative-fuel-ship-orders-up-57-in-2026-as-lng-continues-to-dominate/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "New Wave of Attacks Hits Tankers and LNG Carrier in Strait of Hormuz and Persian Gulf",
-  "fonte": "gCaptain",
-  "url": "https://gcaptain.com/new-wave-of-attacks-hits-tankers-and-lng-carrier-in-strait-of-hormuz-and-persian-gulf/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Oil prices climb after U.S. strikes Iran's Qeshm Island",
-  "fonte": "CNBC Top",
-  "url": "https://www.cnbc.com/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Oil has had a massive run, but a prominent bull sees a turning point on midterm eve",
-  "fonte": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/oil-has-had-a-massive-run-but-a-prominent-bull-sees-a-turning-point-on-midterm-eve-be2c5fa7?mod=mw_rss_topstories"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Oil Tumbles, but Stocks Fail To Launch",
-  "fonte": "WSJ Markets",
-  "url": "https://www.wsj.com/finance/investing/oil-tumbles-but-stocks-fail-to-launch-90972f94?mod=rss_markets_main"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Iea, Ue affronta inverno con stoccaggi gas più bassi dal 2013",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/03/iea-ue-affronta-inverno-con-stoccaggi-gas-piu-bassi-dal-2013_08d7591d-0105-4a3a-a6aa-c708685991cc.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "energia",
-  "titolo": "Calano auto diesel e benzina, aumentano ibride ed elettriche",
-  "fonte": "ANSA Economia",
-  "url": "https://www.ansa.it/sito/notizie/economia/2026/11/03/calano-auto-diesel-e-benzina-aumentano-ibride-ed-elettriche_18989010-5f75-4fe6-9cce-e3286d10ba97.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "WGC lowers outlook for gold investment demand growth as bar buying slows - Reuters",
-  "fonte": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXNhd2d5cnZVajh5dGZkbnVvc3daNEtvT3NWekFmajVxZ0FfWFRlUGVFb0Z3UWsyWFpVYmN4YmNNdXFkM3gtV0FxcFNjUGtHYVFrNFBoUV9JZl83REU3SmlRTU54bXVSS2NubW1nOEJCVXpyVjdCcnNTUmRmNV9YX05UMDVSTG5zaFA2XzRIMDFZU1kyUVlxVzBfeG9MQjhWdUU5ZEI4bkRUbjEwS3QwTXVGNA?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Central Banks Buy Gold at Fastest Pace Since 2024, WGC Says - Bloomberg",
-  "fonte": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVTAzMER5NjBXcnVJSzN5SnlMT2R3WDc5TmI1bHk0clB1QXc2bVluV2xmUzB1SmZ0bGM0bm0xQlNUQnE4eGxGdHZYZDJudy10bjVaNjFTeXphNjVCVHFuY2NPRGtDeXBSV0d6czdjcEFzYlp2SjJpUUZXZkp4VDJtNE9tYkZSQ3lnNUpGZVhzbjJiZEZ0bHRNSHU2VFJERm9mbWtmTk1VRXFtcDNlVFhZdlExR0hmd0xpVDZIb0ZnTnBKdw?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Only central banks are buying gold aggressively - finews.com",
-  "fonte": "finews.com",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcHhWMUxwYWEzOWdoY3FtTDh5VFBKMGVHMVo1ckNwYWF2aW9CTUE5aU5uSW1wcWpZY3dQZzBRbnpidHpaZkhURTRFOG1uSWV6ZWVkaF9oc1AwUXY5S2hhSnNpYWN4UGlXa2lrMkQwR3FHdTNDNVlUX3h4ODMwU0xLWTNFLVN5YlZSUDBTZ0twdDR4aTJSazBUSFQ0RWVzcmdjZ3FMZ0YwLUw3Y2lMS2JjQXZERGVQM0NQWnptSEx1UkctdURBN1A5aHZRZlBKMDN4ZmxQTWk5MWNmdlZLUW14a0Q0MmM?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Central bank gold buying rises 42% as ETF inflows rebound in Q3 - Gulf Business",
-  "fonte": "Gulf Business",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnVfaEI5OHloUUd4eWlZaEZnNkFFVlgwLWxMQk9paDJWOWdMdUhaSXd0RVhJQ1Z3YzJ4amc2VlVzN2JZYXJBRk9pYUQtWFdtSHRoLVB2cW5HZDBabVJaVjJXblhyRkNBTDVrV0tJNTkxVTZIb3E0a2NSaE5NVkNIVENrRHgzVHMwUXZtaC04Z2JuZWpJbWRtN2Z5WkJCY19NcjZJ?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Gold is no longer behaving like a simple safe haven — what are traders missing? - Mitrade",
-  "fonte": "Mitrade",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdm5xYjNVSlVPbHF0a0ZVWFJPN09kMEV0TF96dzl2MVJCNVNrMEVGSV9ZVUl6VkdLcmsxUmpyV0J4dmU2bnJKOTFQTVRyZUZSZnlYZ0d5YmhRX1Izbm9aN0tVelA1WGJpRXlweXRNSVNmOW1leGVwOUFpR1prR1J6UkJ1anNzd2M?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Global Central Bank Gold Purchases Surges 42% As Global Reserve Demand Strengthens - BusinessToday Malaysia",
-  "fonte": "BusinessToday Malaysia",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRktmWkVtMUpNMFdwNG5SdmFaSHZfaTA0WEtBcEFRTmZNYUpjUEJGYWNkZ2VXTFI4R1FVY0I5ZEZ0ZWh4RzJLVnN6czZTTDZZVHpCVVlrU2xxVjk2WVpOYTFjX1JEUGN4Y0IwcnZoUzFydjU0bXlVVF9qakFLbXlHRzRnVFIwT2dsRjhSR2d6M01sZXYxVUYyS093Vl9pemVDVGhvY0pXTW14dk5zaXdUNUpJZmxsRlZGSHdWbXVoSWpsT05j?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Central Banks buy 321 tonnes of Gold in Q3, lifting 2026 demand to 675 tonnes: World Gold Council - The Tribune",
-  "fonte": "The Tribune",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWV90OFVtaGthZG9kVUlmSXk0SHFheXNJdHRuWGc3T1dOS3lLVzdtaEw2NWRzdDBuM1BqaDN4cHlqaVMwM0NRd0RiMjdFX01uSlNlaDk0RFRoMDd4cHM1VXNmVUxnZ18zOEZyU3AzczFQaXBNWEdxV0Q5RDcyaXE4Wk1lX0J2T00zdXE2VmM5aUZtSFFPaGJMaWRhbldSYVlKZ0RSd19BUGk4dFhkSDlJTV9YRmxCQTlrQUpVLXdGX3RNbTlQSTlCVDZ4QlN5R2lYZGdIeVV30gHaAUFVX3lxTE5WQi1fck5XMUEwODdMMzhuNURPR1RIS3VOZTkyeFZDQjV2cFF0dTRPWVU4eVI2aTcwUFBTVDR3RUI5SllkNGhVUWNCUEtRWjZYb1B1R2J0YzZyNlo2NGZrd1lNVlp4VTJjUkN5UlViWnF1a0YtWE1uZElVLS1ERUoxaFFJUlBrQmt4QlFjZHhtc2prNW1sNFIzNWJLUmpSSk9TY3YtYjhlMzlpeVlQVWVON3V0QWdnUGQ3NTFpUEExMDlDYmE3WmJOaGlab3VXMzNFM1o3RzlxVmRR?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Endeavour halts Burkina gold underground as ramp sinks",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/endeavour-halts-burkina-gold-underground-as-ramp-sinks/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Ontario fast-tracks Mayfair’s Fenn-Gib gold project",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/ontario-fast-tracks-mayfairs-fenn-gib-gold-project/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Gold Fields clears major hurdle for Quebec’s Windfall gold mine",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/gold-fields-clears-major-hurdle-for-quebecs-windfall-gold-mine/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Silver One Resources Announces Mobilization of Two Additional Drill Rigs to Accelerate Candelaria Drill Program",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/silver-one-resources-announces-mobilization-of-two-additional-drill-rigs-to-accelerate-candelaria-drill-program/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Fireweed Receives Final Approval to Graduate to the Toronto Stock Exchange",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/fireweed-receives-final-approval-to-graduate-to-the-toronto-stock-exchange/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "WESCAN GOLDFIELDS ANNOUNCES ENGAGEMENT OF RED CLOUD SECURITIES FOR LIQUIDITY SERVICES",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/wescan-goldfields-announces-engagement-of-red-cloud-securities-for-liquidity-services/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Craig Hemke: Gold, Silver — Stack on Weakness, \"Ultimate Game Changer\" Ahead",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/craig-hemke-precious-metals-forecast/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Tavi Costa: Gold Price Takes a Hit — 3 Reasons Why, What's Next",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/tavi-costa-resource-market-forecast/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Dana Samuelson: Gold, Silver Prices Drop — Next Support Levels to Watch",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/dana-samuelson-precious-metals-forecast/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Plato Gold Corp. Confirms Completion of $55,000 Critical-Mineral Flow-Through Private Placement",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/plato-gold-corp-confirms-completion-of-55000-critical-mineral-flow-through-private-placement/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Trinity Silver Shares Drilling Updates at Nueva Chañarcillo and El Nevado Projects in Chile",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/trinity-silver-shares-drilling-updates-at-nueva-chanarcillo-and-el-nevado-projects-in-chile/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Prince Silver: Maiden Resource Estimate in 2027, Manganese Upside",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/prince-silver-maiden-resource-estimate-in-2027-manganese-upside/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Fortuna Advances Diamba Sud Gold Project Permitting in Senegal",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/fortuna-advances-diamba-sud-gold-project-permitting-in-senegal/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Bold Ventures and Gold X2 Sign Definitive Agreement for Sale of 42 Claim Units at Burchell",
-  "fonte": "INN PreciousMet",
-  "url": "https://investingnews.com/bold-ventures-and-gold-x2-sign-definitive-agreement-for-sale-of-42-claim-units-at-burchell/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_preziosi",
-  "titolo": "Australia gold miner Northern Star lifts output amid investor pressure",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/business/materials/australia-gold-miner-northern-star-lifts-output-amid-investor-pressure"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_industriali",
-  "titolo": "Chile copper outlook worsens as price forecast rises",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/chile-copper-outlook-worsens-as-price-forecast-rises/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_industriali",
-  "titolo": "Citi slashes lithium price forecast by 40% on lower demand",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/citi-slashes-lithium-price-forecast-by-40-on-lower-demand/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "metalli_industriali",
-  "titolo": "Hudbay leads $49.8M investment in Pecoy Copper",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/hudbay-leads-49-8m-investment-in-pecoy-copper/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "terre_rare_critici",
-  "titolo": "China's upcoming rare earth export controls could reshape global supply chains - Global Sources",
-  "fonte": "Global Sources",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTJCUEEySmU4eWRTUFQyd0ZYT21nY2JOUHlvUmw3dld3TG82cldpTHkya0NGMlJ6LVhOT3c1cTdSaW9JSWE3bWlxbkJtd3cxQ05FdE9NNlVlOEdLSU8wOGJzSU1UNTNSU0NSSnBFc01MT2Z1VEgwMTNrZTdFSFhEUUJFYmJLckdDeWlCcjN1RklkRmFJNVdCcmRLQzJHelhVOW16cFFWWEhxR0g1S0FTdENJUXRaaHdXOEx5Wl9DVjZRakU?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "terre_rare_critici",
-  "titolo": "China’s Continued Control of Rare Earths Looms Over Trump-Xi Meeting - The New York Times",
-  "fonte": "The New York Times",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mcXRJc2xBY045VThocndCdDFubHNKOV84WFRyR0hBNlE5TjZtZ3AtMHR5R0NCNVM1MnpPV3Z1UE0xcWFyYjRqcDRQWW1RSEhwbHBXV0RJTGxUdFFjTjhiSFFWdHVTNG9hM3pSMjhEQ3ktVUU5NTJQNktiSjY?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "terre_rare_critici",
-  "titolo": "Nouveau Monde Graphite marks key regulatory milestone in Quebec",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/nouveau-monde-graphite-marks-key-regulatory-milestone-in-quebec/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "terre_rare_critici",
-  "titolo": "ACLARA AND ARGONNE NATIONAL LABORATORY COMPLETE THE FIRST PHASE OF DEVELOPING A DIGITAL TWIN FOR HEAVY RARE EARTHS SEPARATION",
-  "fonte": "INN RareEarth",
-  "url": "https://investingnews.com/aclara-and-argonne-national-laboratory-complete-the-first-phase-of-developing-a-digital-twin-for-heavy-rare-earths-separation/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Ford's Chicago plant in May last year. The production line of \"Explorer,\" the flagship sport utility.. - 매일경제",
-  "fonte": "매일경제",
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPMXJnUnVwa0VHaHpQS0FSTVpUVHdrNUhjbXBfUWhrSzV0N2hWSlgxSy1hc1F6UUFQT1BVM0tzRVNKYUE3RWV4Uk9DcDhfYTN4b1ZSVWZR?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "UNCTAD: Tanker freight rates and bunker costs surge amid Hormuz disruptions - safety4sea",
-  "fonte": "safety4sea",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVBBUUEtVVJmQ2hDRVJ4bXZILXZJd3pKbmtRbzFTaUlyY3dmYXJlZFFOREVqZzVQbWx6dUR5aGY1Ui15RmRVc250elQ3Vm9aVkctNVVmV0VSNEpzeXd1UmI1eHotNlpsREZoWEo3S2ZFS29zZDZzeG9fbFZfRTljSXNTc1lmaXdIdTh4c2NtQUFRcEZkdW9ZVUw3QTlIeGM?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Crippling port delays at Jeddah disrupt project cargo schedules - Journal of Commerce",
-  "fonte": "Journal of Commerce",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDNqWWNWS2FRUm01UThhOG1zNXN2RUl2bl9CRnZDRDRuM0JiRm40WDNYV3ZZb1lRTnU2by1FaFJpd05UUGtzclRPOW5IQ2dOTVJna0otbjh0NHRiMU8tUTZ4ZzNsRnROOVBKNmdOb2JOUkhMRHgyTDhMT0pWNWk0S1N5ZTdiVE5Lb2RWX0owby1yU0pNb3pTMnlmNkFEdjNF?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "How conflicts are impacting global supply chains",
-  "fonte": "HellenicShipping",
-  "url": "https://www.hellenicshippingnews.com/how-conflicts-are-impacting-global-supply-chains/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "The Bilbao Port Authority chairs the working group to draw up a report on the FuelEU Maritime Regulation",
-  "fonte": "HellenicShipping",
-  "url": "https://www.hellenicshippingnews.com/the-bilbao-port-authority-chairs-the-working-group-to-draw-up-a-report-on-the-fueleu-maritime-regulation/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "New rail freight service between Haparanda and Gothenburg strengthens trade between Finland, Sweden and global markets",
-  "fonte": "HellenicShipping",
-  "url": "https://www.hellenicshippingnews.com/new-rail-freight-service-between-haparanda-and-gothenburg-strengthens-trade-between-finland-sweden-and-global-markets/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "230-plus immigrants arrested in crackdown targeting unauthorized CDL holders",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/230-plus-immigrants-arrested-in-crackdown-targeting-unauthorized-cdl-holders"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Pamt Corp. reports Q3 net loss, books 109.1% truckload OR",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/pamt-corp-sees-q3-net-loss-books-109-1-truckload-or"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Waiting on EPA ‘27 rule, Rush says it might not be soon",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/waiting-on-epa-27-rule-rush-says-it-might-not-be-soon"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "SONAR SCI: Custom Insights Now Includes Conversion Optimization: Shows Shippers Where to Switch Modes and What They Can Save",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/sonar-sci-custom-insights-now-includes-conversion-optimization-shows-shippers-where-to-switch-modes-and-what-they-can-save"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Amazon, retailers paid more for freight in 3Q",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/amazon-retailers-paid-more-for-freight-in-3q"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Electric Trucking: Why 2,500 Tesla Semis Will Transform Freight",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/electric-trucking-why-2500-tesla-semis-will-transform-freight"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "LTL vs. Truckload: Who emerged stronger from Q3 earnings reports?",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/ltl-vs-truckload-who-emerged-stronger-from-q3-earnings-reports"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Parcel shipping demand to increase 4% during holidays, ShipMatrix says",
-  "fonte": "FreightWaves",
-  "url": "https://www.freightwaves.com/news/parcel-shipping-demand-to-increase-4-during-holidays-shipmatrix-says"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Candidates in Kansas urge supporters to mobilise on voting day",
-  "fonte": "AlJazeera",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/11/3/candidates-in-kansas-urge-supporters-to-mobilise-on-voting-day?traffic_source=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "UK and EU agree draft deal to scrap Brexit red tape over food exports",
-  "fonte": "BBC Business",
-  "url": "https://www.bbc.co.uk/news/articles/cmp3grwre9xdo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "What analysts are saying as Apple’s stock falls after earnings report",
-  "fonte": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/what-analysts-are-saying-as-apples-stock-falls-after-earnings-report-f0afa357?mod=mw_rss_topstories"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Thailand to raise tax on imported EVs to 35% as Chinese brands gain ground",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/thailand-to-raise-tax-on-imported-evs-to-35-as-chinese-brands-gain-ground"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "shipping_logistica",
-  "titolo": "Malaysia transport minister still plans to quit, says megaprojects safe",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/politics/malaysia-transport-minister-still-plans-to-quit-says-megaprojects-safe"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Smugglers Reportedly Pair Top-Tier HBM With Throwaway Server Chips To Dodge U.S. Export Controls, Then Melt Them Apart In China - Wccftech",
-  "fonte": "Wccftech",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObk9vTDhwNFNSblVDay15eFVQeDV4TjhkbkFPR1VycVVudlJLaVprSEF5Um1MbGxYcXFIbnBTOXlPTXJHdzg3NEc5LU5YQTIxMmR5SDh2b05mUnhxRnprbVctTVhrQ2xvcnNfQ0p6a29tcDFNQ19HWGpxMWdfSWQ5QjRIVTBIS3NXZk9GWXN1S2o0SXZVYnJ0TXBVY3Y2bDlTSW5udjdYQdIBrAFBVV95cUxNRHljOV93M3ZHZ2Nka0RXTkd2ODUxWEI4RTdPYldZdFNGVVA1cU1mMXFhMzFpaUctTGpJZy1KQXNzVDdodzZXN1JWS1VCN0xGbDZWbXZDUVY4WWxQLW4tTktmQ1c5VDJPT3FMN2kwYnhIRzg4blJ2anhmc2xLdHB3QVFaalVlNGE2LU9YeEdTWmFQNVVObjVRTld1bDJKZTQzWi1mR0p1YUttdnhx?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Taiwan lawmakers push to tighten chip controls to China - Taiwan News",
-  "fonte": "Taiwan News",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZV1JQQnJRVVNnS2hfWkZ0UjRqV3pBVGdWSk9GSUtYQVZmNFlqcVRTSTAtVHFlV0ZkT0h5b3hlZWtfRDlnOGU4OXF2Skpia0xWMS1kNG03eDk?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "How AI Data Centers Are Driving Up Home Electricity Bills—And Shaping Midterms - Forbes",
-  "fonte": "Forbes",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQnJPTFdxWHdtY1NWU19SRlVlYXRzNzFGMms4Vm5iaFd1WVhTOVQ4eHdXc3ljRUl6VkZVZnprQjhCNTR3R2FYdS1KWTgydDlCSDJIQ19DNl9uX0xEYU5SaG0xUENZV1ZzRVFqZkxqbTg5VVZTQ2tGcExzN2p0QzZTb1o5a1I2Q05rZDFiZC1NUDdQMzdzQTZaQTJwTjNzODY2b1FpeEg1NFEwT3dZeS1VeXZfMV9EV0M2anBpNEtyX3phOS1zRTQ0cG5FOGNqRkhaQXBQQWNiM08tZlpV?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Introducing the Grid Protectors Program - OpenAI",
-  "fonte": "OpenAI",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VR3oxdk1UcmphMkNDb1JRZFBCV0xJY1lmc3NGWkp6WlFTbXNKTzFRcGVWYXpLZk9MQkVEdXp0RWdiOEtYY0ZEdkIxc01DVFpyUXJ1bWl4WG01Z2hSY3c?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "World’s first 800V DC power system for data centers kicks off operations in China - Interesting Engineering",
-  "fonte": "Interesting Engineering",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFBhQkxvdzctVWNlcnRraUNvSVRiSUlsX09vV0pSNVlTOGttckNGRm5GNWNnWWVkazZvNlIyUTJHME9BdlFFMlFIMFd2cEF3MnRjYmNRSXFkaG1aSUpMOTQzSW5iT0VHUkNMNDFsaXF5S2c2bDNWLThNVWU3cGZfag?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Copper Nears Record on AI Power Demand as Junior Drills in Montana - Streetwise Reports",
-  "fonte": "Streetwise Reports",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbWZ3SlVnZk9aWkdhTW50dEx3VEtJNnJpLXVZSTNMTGcybGZheGpJSm5JbFhoRWR1MGpKZnQzcUNmVWt3V1NnS3pob0Vtc3ZsQ0x6bWJ4Z1pBMm9rNDJrV1JWel9ST0k4ZFhqS2lxeGJPbUtpdGxUTTl2SThkQi15NkpYdUJ1WGdfOWF1RV84bzZ4bmlpZVZqanlUVmtOeUxxRGtwVW9VSGJQVVBEZWZQbjRjMkxSNTFPRmlRdVFTdEphZw?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "OpenAI to reduce data center power usage during peak demand - TradingView",
-  "fonte": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWZUb21mOFBONE9MbWJuM3g1Y2FWYk9VSFBGd0p6MVVhMmVETEd6bGxjUkJQQ0FoVEFkamRHLTVQSkZ0dzBZNG5UYkVRM0xsOC1IalRxSXVvdksteEdFaE13dEVQYThFWGRqNGdxSGcxa1dQdXBrZkNyT0dsTzY4UlFuOHhCTWQwSjlLdkowMlY3THVNLVdKVXl1VXBZeHdPYUFyTXBTdUp0ampwV2hXdm9PT1VNcWVLOTMwdS1wVQ?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Envision claims world first with 800 V DC architecture for AI data center - pv magazine Global",
-  "fonte": "pv magazine Global",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnRpZGFBMEFITExXWFBQeXhCbVdMc2NsLXo2VkhyYkNud1RyS3VqMjJLTTZwUncxa1A0R2dhbWpMQ0lZWC1ZUG5tVkMzTldmRkdfeEh4UWVNOXBPbXZXWUFTb09VS0NrbnFSRzhiU3R1TmF3ZmVSbE9CbDZwYlltVHEtM3YxTV9sVWx3S3lvQTBidVpUTlhzaG1NdFBpZXBoMmxGYUNqaUxUM3FNRXhueHVPdw?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "OpenAI considers rebranding data centers to 'AI compute campuses\" as data center backlash intensifies",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/tech-industry/data-centers/openai-considers-rebranding-data-centers-to-ai-compute-campuses-as-data-center-backlash-intensifies-company-reportedly-sees-2028-presidential-election-becoming-an-ai-issue"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Blackstone president calls for more equity to fund AI buildout as debt risks mount",
-  "fonte": "CNBC Top",
-  "url": "https://www.cnbc.com/2026/11/03/equity-ai-debt-blackstone-pimco-financing.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Intel foundry push faces critical test after stock's 45% plunge in October",
-  "fonte": "CNBC Top",
-  "url": "https://www.cnbc.com/2026/11/02/intel-foundry-faces-critical-test-after-stocks-45percent-plunge-in-october.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Brookfield plans for a $27 billion AI data center at UK power station",
-  "fonte": "CNBC Top",
-  "url": "https://www.cnbc.com/2026/11/03/brookfield-ai-data-center-yorkshire-drax.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Nasdaq-100 tumbles into its third correction this year as AI worries mount",
-  "fonte": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/nasdaq-100-tumbles-into-its-third-correction-this-year-as-ai-worries-mount-abee4c0d?mod=mw_rss_topstories"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Apple Is an AI Safe Haven—but Safety Isn’t Cheap",
-  "fonte": "WSJ Markets",
-  "url": "https://www.wsj.com/finance/stocks/apple-is-an-ai-safe-havenbut-safety-isnt-cheap-68fa76f6?mod=rss_markets_main"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Grab eyes more AI investment after Taiwan deal blocked",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/business/technology/grab-eyes-more-ai-investment-after-taiwan-deal-blocked"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Japan's Aisin develops new type of AI chip that cuts energy use 98%",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-aisin-develops-new-type-of-ai-chip-that-cuts-energy-use-98"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "ai_semiconduttori",
-  "titolo": "Nintendo's Mario creator Miyamoto sees 'things we can do' even in AI era",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/editor-s-picks/interview/nintendo-s-mario-creator-miyamoto-sees-things-we-can-do-even-in-ai-era"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "$712 billion wiped off world’s biggest mining companies since start of Iran war",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/712-billion-wiped-off-worlds-biggest-mining-companies-since-the-start-of-the-iran-war/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Iran Says Contacts Over Ending War Continue After Talks Finish With No Breakthrough",
-  "fonte": "gCaptain",
-  "url": "https://gcaptain.com/iran-says-contacts-over-ending-war-continue-after-talks-finish-with-no-breakthrough/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Grab a huge $1,229 saving on this 18-inch Alienware gaming laptop with an RTX 5070",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/laptops/gaming-laptops/grab-a-huge-usd1-229-saving-on-this-18-inch-alienware-gaming-laptop-with-an-rtx-5070-area-51-machine-packs-a-24-core-intel-cpu-32gb-ddr5-and-a-1tb-ssd-for-usd2-449-99"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Tachyum, developer of heavily-delayed universal Prodigy processor, voluntarily files for bankruptcy",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/pc-components/cpus/tachyum-developer-of-heavily-delayed-universal-prodigy-processor-voluntarily-files-for-bankruptcy-future-of-prodigy-ip-unknown-as-company-begins-bankruptcy-proceedings"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Putin demands Russian data centers supply capacity to the state in wake of Ukraine drone attacks",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/tech-industry/data-centers/putin-demands-russian-data-centers-supply-capacity-to-the-state-in-wake-of-ukraine-drone-attacks-10-percent-capacity-must-be-available-for-state-it-infrastructure-with-24-hours-notice"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Creality K3 Review: It’s a Tool Changer, not a game changer",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/3d-printing/creality-k3-review"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "16GB Raspberry Pi 5 hiked to $385, more than triple its launch price",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/raspberry-pi/16gb-raspberry-pi-5-hiked-to-usd385-more-than-triple-its-launch-price-makers-are-already-shifting-to-pico-esp32-for-small-projects-mini-pcs-for-more-ambitious-tasks"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Gamer's Asus TUF monitor blocks bullet fired through wall during Call of Duty session",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/monitors/gaming-monitors/gamers-asus-tuf-monitor-blocks-bullet-fired-through-wall-during-call-of-duty-session-says-280hz-monitor-is-the-best-usd280-i-ever-spent"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Apple finally has a touchscreen MacBook. Why now?",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/laptops/macbooks/apple-finally-has-a-touchscreen-macbook-why-now"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Triple your Nintendo Switch 2's storage for just $99",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/pc-components/microsd-cards/triple-your-nintendo-switch-2s-storage-for-just-usd99-save-usd50-on-this-ultra-fast-512gb-samsung-p9-microsd-card-for-a-limited-time-only"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Hackers claim to have stolen 23TB of data from Russian statistics body, including Ukraine war casualty figures",
-  "fonte": "Tom's Hardware",
-  "url": "https://www.tomshardware.com/tech-industry/cyber-security/hackers-claim-to-have-stolen-23tb-of-data-from-russian-statistics-body-including-ukraine-war-casualty-figures-russian-federal-state-statistics-service-admits-its-servers-were-hit-by-coordinated-cyberattacks"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Russia is giving its drones bigger antennas to beat Ukrainian jamming",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/global/europe/2026/11/02/russia-is-giving-its-drones-bigger-antennas-to-beat-ukrainian-jamming/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "US approves $2.1 billion Patriot missile sale to Ukraine",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/global/europe/2026/11/02/us-approves-2-1-billion-patriot-missile-sale-to-ukraine/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Tiny Ukrainian receiver intercepts Russian drone feeds in real time",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/industry/techwatch/2026/11/02/tiny-ukrainian-receiver-intercepts-russian-drone-feeds-in-real-time/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "What could the Humvee of the future look like?",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/video/2026/11/02/what-could-the-humvee-of-the-future-look-like/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "High-energy lasers, drones and power: Innovations in defense tech | Business of Defense – Part 1",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/video/2026/11/02/high-energy-lasers-drones-and-power-innovations-in-defense-tech-business-of-defense-part-1/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Rise of the defense industry innovators | Defense News Weekly Full Episode 11.3.26",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/video/2026/11/02/rise-of-the-defense-industry-innovators-defense-news-weekly-full-episode-11-3-26/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Oshkosh partners with startup to build military drones",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/industry/techwatch/2026/11/02/oshkosh-partners-with-startup-to-build-military-drones/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "From No Credit to Good Credit — Start Here | Money Minute",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/video/2026/11/02/from-no-credit-to-good-credit-start-here-money-minute/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Industry needs more consistent demand signal to scale UGV production: Autonomy consortium exec",
-  "fonte": "BreakingDefense",
-  "url": "https://breakingdefense.com/2026/11/industry-needs-more-consistent-demand-signal-to-scale-ugv-production-autonomy-consortium-exec/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Saab unveils new speed assault boat for Swedish Navy",
-  "fonte": "BreakingDefense",
-  "url": "https://breakingdefense.com/2026/11/saab-unveils-new-speed-assault-boat-for-swedish-navy/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Greece inks deal for KC-390 fleet",
-  "fonte": "BreakingDefense",
-  "url": "https://breakingdefense.com/2026/11/greece-inks-deal-for-kc-390-fleet/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Pacific Command bolsters network defense with Cyber Defense Forces Pacific",
-  "fonte": "BreakingDefense",
-  "url": "https://breakingdefense.com/2026/11/pacific-command-bolsters-network-defense-with-cyber-defense-forces-pacific/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "US hits Qeshm Island, Pezeshkian signals more diplomacy: Iran war latest",
-  "fonte": "AlJazeera",
-  "url": "https://www.aljazeera.com/news/2026/11/3/us-hits-qeshm-island-pezeshkian-signals-more-diplomacy-iran-war-latest?traffic_source=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia",
-  "fonte": "AlJazeera",
-  "url": "https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia?traffic_source=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Sudan’s displaced return to new challenges in war-battered Khartoum",
-  "fonte": "AlJazeera",
-  "url": "https://www.aljazeera.com/features/2026/11/3/sudans-displaced-return-to-new-challenges-in-war-battered-khartoum?traffic_source=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Fighting returns to Kherson region after longest Ukraine war ceasefire",
-  "fonte": "BBC World",
-  "url": "https://www.bbc.co.uk/news/articles/ckg5jlyp66jzo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Hedge Fund Elliott Warns of FOGO: Fear of Getting Obliterated in the Market",
-  "fonte": "WSJ Markets",
-  "url": "https://www.wsj.com/finance/investing/hedge-fund-elliott-warns-of-fogo-fear-of-getting-obliterated-in-the-market-a2cc7027?mod=rss_markets_main"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "difesa_geopolitica",
-  "titolo": "Ethics drive Wardah to pinnacle of Southeast Asia's beauty brands",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/spotlight/asean-money/ethics-drive-wardah-to-pinnacle-of-southeast-asia-s-beauty-brands"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Fed will vote on rates less often. What that could mean for borrowers - CNBC",
-  "fonte": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2s1TjF5cEFpQnNoNk56UU1ILW12OWJpWjQ4ellNWUdjeFQwN0c3TGh3OEtLdk5sVDJHWHlISEhyZG9qS0lXSndiX2xpQ2FXcUQ2Y0V3emt3cTVLRnVqeTl3LTdFa01WTHBMMV9DWlViRExVQWMyWTZSVjUwV2V3UDBR0gGHAUFVX3lxTE9Zcm9XMks4V2g5TmdoOWVIR0Q3VGVwM2pmVk9EbVZVb1N2YlBNZ3RsSkhkdEUxVFROd3NReGxUSm1Ga3dvWVl4eXpsOG5iSFdMUFN1N0dHZFdBZ1hXZURzMmdyWGcyM2RrVUdHa21wcS1nWWNYXzJmc2xyTnBpWjdwZkM4ZzdFYw?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Georgia Economist Dr Nikki Finlay Explains What 3.7 Percent Inflation, Slower Hiring and a Fed Pause Mean for Households - The Des Moines Register",
-  "fonte": "The Des Moines Register",
-  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdEdDRGhrejBfbl9xbE9Fd1U3ZUEtUXBueDEzQndCUjh6eEVJcUkwdV9LOXg4aF93V1Fka1hJWVNfajI3Tjh4V28zd3dpZ2toVmV5MGZnS3poUzhBMHp4MlRaWWlVNER0OHJiTFA4UjZIbzVyei1nUlozeTQyN2tfRmx2TnZWTUFPM2RXSWg2LTFMNnpXVUJrNk9yYVl2S0YtVDlwWjc1R2RfeGU5THZ5aGduLUJrVEdIU0xKa2hVLVNiRlYzNjlSZVlmbWIwemtkdHNIUUpORF9LVjc4MlYwNVFEZWtvZFVaUDU3VE83ajZIYW1DQ1k2X0Jlb05QOUdNLVpUZkZaeTZjTml2b3c?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "US Dollar: Strong view intact after FOMC hold – HSBC - FXStreet",
-  "fonte": "FXStreet",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRW56TzJHQWVsWHUwc3poSVgxczE0MkZhR2NvaVVEN1JlYVZuek40c3I5TWhSRV9JOEVQcjNxVmpxQjB1N2FXYXR2SW1LejYtMU5FUlhlRlhDVHZ1TmMwTHVSMGNRckVObkNsRjEzTmlXVGxwOFo4aEhhQnFxV1Y1a0VPdjB4NjZiakVTeTl2cDU0MV9LVlJj?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Tassi BCE, previsioni: cosa aspettarsi da dicembre e nel 2027 - PMI.it",
-  "fonte": "PMI.it",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nRUVSOTdKUHVERkZDLV9iajN0MzhlTGNvOEFZNklvMC1acG11NDlQTVFIYTRsRnFZSFRYUm9OenRzc19nNVNPMk5vNHFNZ2MwX1ZQSm9uaERfYTFJbGZjMkdJOUdnNHVXQlAteHRiVXNyRFFTeVhMZA?oc=5"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "St Barbara to restart Touquoy amid federal review hurdle",
-  "fonte": "Mining.com",
-  "url": "https://www.mining.com/st-barbara-to-restart-touquoy-amid-federal-review-hurdle/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "LNG Bunker Snapshot: Singapore-ARA spread narrows as European gas supply concerns lift Rotterdam",
-  "fonte": "HellenicShipping",
-  "url": "https://www.hellenicshippingnews.com/lng-bunker-snapshot-singapore-ara-spread-narrows-as-european-gas-supply-concerns-lift-rotterdam/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Big deals in European defense and American fighters | Defense Dollars",
-  "fonte": "DefenseNews",
-  "url": "https://www.defensenews.com/video/2026/11/02/big-deals-in-european-defense-and-american-fighters-defense-dollars/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Swiss inflation surprises higher in October but core prices offer some relief",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/swiss-inflation-surprises-higher-in-october-but-core-prices-offer-some-relief/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "US-Iran deal still out of reach despite fresh diplomatic hopes ahead of US midterms",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/us-iran-deal-still-out-of-reach-despite-fresh-diplomatic-hopes-ahead-of-us-midterms/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "investingLive Asia-Pacific market news: RBA hikes to 18-year high",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-rba-hikes-to-18-year-high/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "US construction spending for the month of September -1.9% versus 0.3% estimate",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/us-instruction-spending-for-the-month-of-september-1-9-versus-0-3-estimate/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "US ISM manufacturing PMI for October 55.5 versus 54.5 estimate",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-october-55-5-versus-54-5-estimate/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "US S&P Global final manufacturing PMI for October 54.9 vs 56.0 preliminary",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/us-s-p-global-final-manufacturing-pmi-for-october-54-9-vs-56-0-preliminary/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Canada S&P global manufacturing PMI 49.6 versus 51.5 last month",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/canada-s-p-global-manufacturing-pmi-49-6-versus-51-5-last-month/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "US election: The key races that could tip control of Congress",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/us-election-the-key-races-that-could-tip-control-of-congress/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Iran’s Pezeshkian says Supreme Leader has granted government some authority on dialogue",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/iran-s-pezeshkian-says-supreme-leader-has-granted-government-some-authority-on-dialogue/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "investingLive European session wrap: Oil sinks, stocks steady as US midterm elections loom",
-  "fonte": "ForexLive",
-  "url": "https://investinglive.com/news/investinglive-european-session-wrap-oil-sinks-stocks-steady-as-us-midterm-elections-loom/"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Thousands of European troops to rehearse Ukraine deployment in event of peace",
-  "fonte": "BBC World",
-  "url": "https://www.bbc.co.uk/news/articles/cm3wv085ne6po?at_medium=RSS&at_campaign=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Poundland's former owner offers to invest as minister prepares to meet board",
-  "fonte": "BBC Business",
-  "url": "https://www.bbc.co.uk/news/articles/ck1wv1j0xgywo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Australia hikes rates to 18-year high to fight inflation",
-  "fonte": "CNBC Top",
-  "url": "https://www.cnbc.com/2026/11/03/australia-hikes-rates-18-year-high-finflation.html"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "Health Insurance Is the Sleeper Inflation Issue",
-  "fonte": "WSJ Markets",
-  "url": "https://www.wsj.com/finance/investing/health-insurance-is-the-sleeper-inflation-issue-fea899df?mod=rss_markets_main"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "China's cable-cutting threat reaches Taiwan and the Philippines",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/opinion/china-s-cable-cutting-threat-reaches-taiwan-and-the-philippines"
- },
- {
-  "data": "2026-11-03",
-  "categoria": "valute_fx",
-  "titolo": "The great yen rebalancing",
-  "fonte": "Nikkei Asia",
-  "url": "https://asia.nikkei.com/opinion/the-great-yen-rebalancing"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "Oil drops 7% as Iran signals openness to peace talks - Reuters",
-  "fonte": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHdxcnVlWmx5T1pjbDZQS19XeXlYTW1xZmNONnJQWHk4YU1EQTRzZFZQVEJxYjd6WEJTN2pfZC10ZGlzXzVURVdHZkg1RjZGY2tjN0ZVRjNRc0p4UmQ1c2F6MUt4eEpHSml6Z3Q4WHpqV094aEo0dTlVbk00OGFBazlmdGhsWGdtckFHQjlBTVU5Q0FRR3hxUnVmcVpPeGZsTHBlWmhTdw?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "Crude Oil Prices Sink on Hopes Diplomacy Can End US-Iran Conflict - Barchart.com",
-  "fonte": "Barchart.com",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFdkMTRrZkxFMmVOS25zc2Y1QV9lbm1jOC1XdjZTTEx3Y09MdHN2RXhPSDgzVjdPTTVOWHpIeGVMZXRtWWhxRnhOT1k3TnlyZXc1aHBXWmVIODhWTERwX3FxX2ZlbWMzVEpFT0FmM2pFdUs4SFI5YXZlb3pKdURoa0pzQWxOM2o5LWJXTlc1emFpbkUyS3NBbHVlVDJ2Ry1oSnNXbVgyX0Q0bkQyS0E?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "TotalEnergies signs five-year LNG supply deal with ADNOC Gas - Reuters",
-  "fonte": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUU5cElGQ09ralplSnBSZndCTTRVMVFib3B0Mm1mS1BuNmYxOXNQSlRBTmVHMzl3c3hCWFM3SXRtamFaTG5NTk9FcFI5aHlnbEx5UVNqOXM4VUY1NmRlYTJGNWNlblVsNnBOcEtWOVBiSDFSdEhweGw3VWVFUV9oTVg1MHlwbE91dWx6TGtEZzVfNy1VVVZDVUI1OEplQTZmMlp0ODVoRGs3ZGNkN3dtOVp3?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "TotalEnergies Bags 15-Year Deal to Supply LNG to China's Jiangsu - Rigzone",
-  "fonte": "Rigzone",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSjh5REo1VGJKdXNlMTItQkI0OHM1T1lvZEp3VE16N00zdnhObGlobjNEOWgzY3dYZU5zQ040YW95RjlZM2g2cWdUMUl6MkREZ3Z6akRkN0xGaFVCSFNqV1dQb0dWcXRRWlZXY3dqWjNUTGZUM0ZBRFFpSDR0d0cyb1FkbElyYkNIclhDVzF3WThoT01NN0tvMjBSRUo2N242a1FBU1ZUNTE4azlaMjM3ZEdzMFRtNVJWZERN?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "China: TotalEnergies to Supply 900,000 Tons of LNG per Year to Jiangsu Guoxin Group for 15 Years - Yahoo Finance",
-  "fonte": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdmdQZ2hPcm9Wa3R5VlRSdVJwbGF2VGJ5R3ZVeEFXelVNSGVNVUQ0NWE3OGN4UmpLUGMtMHk5d1BvV1dpYklZeS1BcC1obEVuN25vdUNycTVjUEhfZk55TXoxM1YzWk1jUzVaYnFfSzBFOXV5STlGRm12Uk9TXzVBemJQeldOVERmTm14eEFEX3hDREFQdmc?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "Growing LNG supply eases the Hormuz squeeze on gas - Energy Live News",
-  "fonte": "Energy Live News",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzlKemExOGdHTDlDV0JRTksyNDZjbEd6Z3pkOTh6dGVLSExZNGRzWWs1N0F2V2l3MGZqUnRfWlloc3Y0bFdmZTBzWVZXa08yUllqQmx2bGtLcUl5cWhCZEdlZm9ucDI0RWJxZ25nTTFzUHQzMS13czJCNEpMSC1BbUN5Sko5MW5aOFFkQWpabnNDTkFHSDQ1Qg?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "ADNOC Gas Inks TotalEnergies Deal as Global LNG Business Expands - Natural Gas Intelligence",
-  "fonte": "Natural Gas Intelligence",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalVPZzl3bE85YU1GYnE4N09JNTVSYnhfY21EZ2pQTTd0dHgyUlFwWHlmYU1acWkteURhcGtpbXg1ZVZlLWlORzVENERzUEtSNklUYmpEX2FRc1lGcGZFRzM1WjR3WnlHZkNsZXVBY254dkpxbkZiRHBpbWwtTFZnb3pHVlJBaThhSk5zTlEzYU5VMHR3LThZSTNrLTBsNnc?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "TotalEnergies signs preliminary 15-year China LNG deal for 900,000 tonnes - Oil & Gas Middle East",
-  "fonte": "Oil & Gas Middle East",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcS1aYnlYbVJzeUM0YXNsWmQzYlFtT1VoY1liOU5WV19KWWdQOUljQzIxNEJoLUs2TUpZUEhvai1XNVhta3J2dVpaZ082ZGNEYWhRODRlOU5ZZEpGTXR5MzNGQVZTX2ozQ2tSQ1pucWlsZkZ6dGd5QkU3WXJxVTFUbEhXc2pNcjQ?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "Hormuz Supply Disruption Reverberates as IEA Expects Global LNG Supply to Fall by 20 Billion Cubic Meters in 2026 - BigGo Finance",
-  "fonte": "BigGo Finance",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jZVB0ck1Eb25RUVZXb0d1UkZ6eVFfQktzQkFvTEwyVy0tejdlY1ZPUEdLNzBiZjJGRUhDUkgzUGdkMDA1OFJnejB6VUEtZ09MeWV2Z1BiX195aFEzemphVEJEZXZpS3JQRzJnVmNGVEhWZEVDeVE?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "TotalEnergies and ADNOC Gas agree on LNG supply - Inspenet",
-  "fonte": "Inspenet",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LOWd2Y3pqUWtXQ3ROWWdmbEJZLXBFSmFtUWprV0UtcDhxSldJMF9MNFNSOFVDZTJLSDJLZ28xTnJrVW1UVml2M1c4Uk10b1BreWF4YkZ4VHpuX3JYNGZPQXVtNXJjX3ZTUmt6Yk10UXF1d3dNSnhz?oc=5"
- },
- {
-  "data": "2026-11-04",
-  "categoria": "energia",
-  "titolo": "Bloom Energy's New Guidance Implies Up to $1.55 Billion in Q4 Revenue. Can It Deliver? - The Globe and Mail",
-  "fonte": "The Globe and Mail",
-  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWTNodFl2UUNYbkJneFhIX2NEWmdJaDdMSXdObFN1VklGNnlaSVlQMW5xZ0hBeE1rTG1rbFlNT3k4MkxSVGgtVGQwd0FvWWFaLXJUQ3NJcjV4ZE9aWUdNSVVMcWh2QTZIZVlXYjduREZaTE1vNXFzdm9FZUxWNkppbnNrZkR3Vm9xWHZEeW10U3ZnV1d2MHRaLXNaYTJPNFhjWldVTm9QNm95U2dIV0VMb01vWnV0QzRsa0lOa3FLcFA5OGxLTGVlbDlzV3pydXhZSlhXc1ppZ1pvSmdYRDVJS08yNEFtZnFkeW5hbzRGd0lSanhSQkl5dzZJSVQzWjA?oc=5"
- },
- {
   "data": "2026-11-04",
   "categoria": "energia",
   "titolo": "Europa in rialzo mentre petrolio e gas crollano: cosa c’è dietro - SoldiOnline.it",
@@ -34998,5 +33822,1181 @@
   "titolo": "Borsa: l'Europa allunga il passo con Wall Street positiva, Milano +1,3%",
   "fonte": "ANSA Economia",
   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/borsa-leuropa-allunga-il-passo-con-wall-street-positiva-milano-13_14e437a5-9136-4602-877b-556266c8470a.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Hormuz closure cuts OPEC oil production by 30% and threatens demand growth this year, cartel says - CNBC",
+  "fonte": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlU0RHFoaTZCWTVvcGd0VlhONEtFeXk3cDVzUFQ5cGRwbDJyUXJrdUFoR1dUdk1ZYkRGclh0NXpEZl8wWktIeU5PLUVyOUxfUHVHanlJeWZMbmRPTWdTWDRTNXpqU2pWMVZhb0kwazY1NG1ZSVZ0ZUNoRENTVk96QUpvY0JvbTlfVHpYcHZR0gGTAUFVX3lxTE9VaEtRRzd4Uk1PdHNaV2ZLQzFOc1VPZFVheVhlejV5NVB6a0sxQU5HanlXLUhBUW9XWUFYenNpdHMxZ1Flb2tsd0xqZjRnNHVESVJQY3ViQVVyck5XUFNfREp4WDlSSU5DVkc2Y1RnZUZqVzNiY2VhTjlBcnplTzNtbU5zZXh0ZEZ5YU9lQ2NzbzItRQ?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In - Crude Oil Prices Today | OilPrice.com",
+  "fonte": "Crude Oil Prices Today | OilPrice.com",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDlHSm5BTzd3MzNDRDR3TXZZSjI2N2l1R0xUUDhFZHQ5bmdMbWlINTZhZm00Q0V4TnEyZThRRjJJM21sZ2txaGt5NUJ1bTdlekVlYUlvVFlYQ0k5Mk5hMWVUN3VJSjF2c0NmLUl4NEhOUVljVG9FYUZ5NnJRWjhWS3JlUG5EN0hWS0JmMVJ2WEpFTE15enFfZU5URlJTM2FtaDFfSVpSUUtITWtUYWRjV1hnbmM2cWM5MmfSAb8BQVVfeXFMT09CRUp6NTlRQnV6MHdWNDBfQXZjYTJYanJpQXNQaWI3OUl1eXdJR0xzcnpVRzlxMTRKVkpHOVhqdXlZdFZEZ3lSRmZxUGdZZHA2MkpmeDBBbDdBUlNvSW02QXZkUXVjdUVFeTJGSVl6Y3IwTzktcmNoYzhGX0Fid1dIWWZmVlBQM1RFRTZNd3M5WmgxMG9Ud1RxazFmdkplYVVQbjRwNmdGVUxsOG9nbG1PZU5PcWRCR2F1aVdNQ0E?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Deloitte: Five trends could reshape oil and gas in 2027 - Oil & Gas Journal",
+  "fonte": "Oil & Gas Journal",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXgzSGZLRmhkY01GQU03WXUzNTBSRXF5LVJmOThPbjd0czc5eG90Wm5YTV9DeDJzUko1Z3NBSS1RMDA5UFNULWg1b0tFOWRsSGRkZERITEk4Ynp0RGxRbWJZeWQySDhCMTVla0szaUozeXBqNnFmVFRTQlBJVXVMampfOUs2Smh2bDVsckdCMjRnZTRfcUN0ZUhXcmxwMmpOVHZjTDJyTGNlRHFSczluQ0hYd001VkQ5YVhmVWxvdlA?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "LNG supply to fall by 350mmcfd for 12 hours on Friday - New Age BD",
+  "fonte": "New Age BD",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcVRtME5aeDA5RmVoRXZJU3NpQU1BQnEzOXBCSENvaFZRLWhaZkx4UHN6Y2dkVTgwZjhwcXBJeXQweUg1cGxudjJkMmV2NVpCME5hTkR0UmQ2eks5YXU2TWJHaHpqcnJsY2hxWEs4M2R3QjFZR2NTSlgweHFMbUh2SDM2aFQ0WlQyZVQtSU1HSGUxVDdXVlZLWHZIc1N5Nmozb3AwSVhB?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Signing of Long-Term Agreement to Purchase LNG from the Papua LNG Project - Marubeni Corporation",
+  "fonte": "Marubeni Corporation",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JdVd4SFE3c3ZmVFpIVElhTHVwTlZ5Y3ZfS29aRThUOWJ6Rm9BWjFLclRKdHo1Y3ZiMFZqa0dVYkVOSXBHcnNVNGRsSVNzSzk1aDI0RVh2bU9wWm9yb1RmWGF1TWRXZk0?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Ship captains and crews crossing Hormuz earn so much they're 'almost being viewed as mercenaries' - Fortune",
+  "fonte": "Fortune",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTdOMGpITUdOSkdpMFVLSWR4Tm9OUHJrd203RmtVVWx1aUxBd2xGUjRibDFzRW9pTXJQeU5EZE5LMm1PdmVoRFlYMTdWNGZlMDlRbzRNUWdkbFJIaTJ0Q2dZSl9HQnBzMW5wZHhfamw4bmFza0JFWFlSNGd5T2tBTVpiY3R0Nm5hb0Rkai1zc3U1Ujk3WU90WlVMRENkMlF1eV9uVTdLUWRvcl9XNnc?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Germany Needs Backup Power. It Does Not Need 15 Years of Gas Lock-In",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Energy/Natural-Gas/Germany-Needs-Backup-Power-It-Does-Not-Need-15-Years-of-Gas-Lock-In.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Airlines Face a Costly Battle to Decarbonize by 2050",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-a-Costly-Battle-to-Decarbonize-by-2050.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Energy/Energy-General/Americans-Are-More-Worried-About-Heating-Bills-Than-Christmas-Gifts.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Sees-Global-LNG-Output-Jumping-66-Million-Tonnes-in-2027.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Russia’s Baltic Crude Oil Exports Rise 7.3% as Refining Slumps",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Baltic-Crude-Oil-Exports-Rise-73-as-Refining-Slumps.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Iran Shuts Down Public Institutions as Energy Crisis Deepens",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "China’s Solar Overcapacity Set to Persist into 2027",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Solar-Overcapacity-Set-to-Persist-into-2027.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Seeks-to-Become-a-Safe-Haven-for-Gulf-Oil-Transfers.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "China Faces Its Biggest Oil Demand Slump on Record",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Eyes-Revival-of-Idled-Louisiana-Oil-Refinery.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "A closer look at Troilus and Hitachi’s C$455 million deal",
+  "fonte": "Mining.com",
+  "url": "https://www.mining.com/a-closer-look-at-troilus-and-hitachis-c455m-deal/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Putin eyes second life for Russian coal mines as data centres",
+  "fonte": "Mining.com",
+  "url": "https://www.mining.com/putin-eyes-second-life-for-russian-coal-mines-as-data-centres/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
+  "fonte": "gCaptain",
+  "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Iran closes some schools to save energy as Rubio defends US pressure",
+  "fonte": "AlJazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Ministero Interno ed Enel firmano Protocollo per contrastare frodi e furti di energia",
+  "fonte": "ANSA Economia",
+  "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/ministero-interno-ed-enel-firmano-protocollo-per-contrastare-frodi-e-furti-di-energia_6fb137b3-176d-4136-b507-594bfa137bd4.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Japan internal politics drive talks on allowing US nuclear armed ships",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/politics/defense/japan-internal-politics-drive-talks-on-allowing-us-nuclear-armed-ships"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Japan industrial gas supplier Air Water to get $600m investment from Itochu",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/business/business-deals/japan-industrial-gas-supplier-air-water-to-get-600m-investment-from-itochu"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
+  "fonte": "OilPrice",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Cheaper-Fuel-Likely-Pulled-US-Inflation-Down-01-in-November.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Il gas in aumento (+3%) a 78 euro al Megawattora",
+  "fonte": "ANSA Economia",
+  "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/il-gas-in-aumento-3-a-78-euro-al-megawattora_e02eb0f3-f0b0-4458-ac1a-37c9d563ace4.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "Russia set to export record oil volumes from western ports in June, sources say - Reuters",
+  "fonte": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmF0dTVyVFk0cF9BZTJ1cDRmcHNPMU1RNGwydUZpR3FGOXNqUzFBc1g5QWZ5b0piSDA3NUg2QnQxRjBHcU9BUHJQcE5fVmFmV0tWcHJ6dEJUU19EWjhvZ1ZRVVU5dGFvV1hhSF8xZE5FWGwtdWFqR0xGWkdFMHVPbUJ1SVFDRUZweHBVYXpibXFMa2lmNFFwWXB0TWJ3WlJDVHFpeXVZRDczV3c5a0l5QkxqZ1cxa2NaUTVR?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "energia",
+  "titolo": "California's PG&E is betting data centers will cut energy bills and has begun the long fight to prove it - Business Insider",
+  "fonte": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGVFTGZpYnYyRjBIMDVYRUFGT2Y1WXktOWNudE9EQk5IbzZGc0ZwTE5LamhuRlk0REJ5UURIQVJVdmU5MUhycWYyMkplYWlMZmxGSE1HV19DWTdBOUg5OWtTcVJGYkw3ZTBUcUp6aGpibkp1dWVZakltNGNVN2RFZDRNbkpGSnhrcWVnOUVXNzZ2bWJ2XzVYc3VlOA?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Gold Could Gain Up to 20% Next Year, Industry Body Says - WSJ",
+  "fonte": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnZuazFoX2t2dVNjUmEzNjlxME81YTlmdXRldDBQUWVfeWNhN1JNLVhVRHRhbDJFQzNXcGhQMnlCcmFvREFiMnJUbmQxbkxNMHlrVkhiaGFBRlNHem55OWRZWmhkbjJXcnB2elRRZWplczFWUjNSdFFtTUN4MHRXeExhemxMTEdWYjltTFlxd1ZIYzhORFVKWUROM1VSbnZ4UzU4YmZ6d1V3WGlvdUVr?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Gold Outlook 2027: Navigating the bends - World Gold Council",
+  "fonte": "World Gold Council",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Gold, Silver, Platinum, and Palladium Rose in Tandem; Platinum Gained Over 3%; the Precious Metals Sector Strengthened; Hunan Silver Led the Gains [SMM Flash News] - Shanghai Metals Market",
+  "fonte": "Shanghai Metals Market",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRm5VcE9IVm9oNDFyWWNTaElDMnBRZ0hFd2l4Vk5zQm5ZSnpxUmJmb0dzYWRnRUJ6b3BBbkdrMWdWUnRBcVJLU1pQUnlMVDZTcHEwN2lDMl9PejRIdUYyUG1IenNKUktDbGctYWNHS2hIMzF4RGlTS2x1bUl2WEVOclpiTTlFc1JJQ2pJZWY3WmpUWE1mZDRjMHc1Yl9RMExsWGdESVhHYlhHanBXM0NtQ0ZtQ1I2R01Rc1hwR0lLLXdBem9GS001NUxCOVV6Z1VZY01EUUdCTmVOOU5kbUFxUGxEVmU2SW8wdzJLLVNKc3cwcEY0LUN4OW9MSjI?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Lundin Gold Approves US$300 Million Mine-to-Mill Expansion in Ecuador",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/lundin-gold-approves-ecuador-expansion/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Revival Gold Completes Strategic Investment by North American Gold Producer and Associated EMR Anti-Dilution Right",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/revival-gold-completes-strategic-investment-by-north-american-gold-producer-and-associated-emr-anti-dilution-right/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Safi Silver Expands Size of its Addana Project to 304 km2 and Renews Two Exploration Permits in Morocco and Engages Independent Trading Group as Market Maker",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/safi-silver-expands-size-of-its-addana-project-to-304-km2-and-renews-two-exploration-permits-in-morocco-and-engages-independent-trading-group-as-market-maker/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Silver Hammer Fall Exploration Program Expands Surface Gold Anomaly and Grab Samples Return up to 9,102 g/t Silver and 10.84% Copper at the Eliza Silver Project in Nevada",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/silver-hammer-fall-exploration-program-expands-surface-gold-anomaly-and-grab-samples-return-up-to-9102-g-t-silver-and-10-84-copper-at-the-eliza-silver-project-in-nevada/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Magna Terra Completes High-Resolution Airborne Geophysical Survey at Fournier Lake Gold Project in Northern New Brunswick",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/magna-terra-completes-high-resolution-airborne-geophysical-survey-at-fournier-lake-gold-project-in-northern-new-brunswick/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Tiger Gold Intersects 467.2 m @ 0.5 g/t Au from Surface, Including 6 m at 1.4 g/t Au, at Ceibal",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/tiger-gold-intersects-467-2-m-0-5-g-t-au-from-surface-including-6-m-at-1-4-g-t-au-at-ceibal/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "ESGold Completes 8,060-Metre Drilling Program at Montauban",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/esgold-completes-8060-metre-drilling-program-at-montauban/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Gold set for biggest intraday drop in over two weeks as Fed outlook weighs - Reuters",
+  "fonte": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_preziosi",
+  "titolo": "Goldcana Completes Initial Exploration And Airborne Geophysical Survey At La Sarre Gold Project, Advances Multiple Targets Toward Maiden Drilling",
+  "fonte": "INN PreciousMet",
+  "url": "https://investingnews.com/goldcana-completes-initial-exploration-and-airborne-geophysical-survey-at-la-sarre-gold-project-advances-multiple-targets-toward-maiden-drilling/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_industriali",
+  "titolo": "Lithium, nickel & rare earth metals: Can India's clean energy boom create new investment opportunities? - The Economic Times",
+  "fonte": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPS0JtNjAtaXhHWE1meXkySFROU0lLSEN3RVRwOUZDdjlVd1IxWl9qaHhrTlRROTl6dzJHbDJJWmpQaENNcWJLOTJ1Ylk1S1A5bWhKSGFnZDFaSl95cnpVUHBsbFVxN25McmNhTG9MZThzY3l5dVlFUFZ4Tkx6eUN5OUlmLXFvdE9FUzBQWEV1ZEd3XzJLX2E1MF9RcXMyR0lVZkpkR0gyMmp5bUNnNURKZTQxVjA4QVp6V2JoVW1NOGpHQ0stNWFEeGM4dmN5elpDT19OdF9oQlh5ZDRCX3JCU0hfNm9NTEc1NXB6aXZJWnprRVdGQ05GYm12STFvZUZQTUE?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_industriali",
+  "titolo": "Solara scoops up US lithium assets on market recovery hopes",
+  "fonte": "Mining.com",
+  "url": "https://www.mining.com/solara-scoops-up-us-lithium-assets-on-market-recovery-hopes/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_industriali",
+  "titolo": "BHP secures labour deal at Chile’s Spence copper mine",
+  "fonte": "Mining.com",
+  "url": "https://www.mining.com/bhp-secures-labour-deal-at-chiles-spence-copper-mine/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "metalli_industriali",
+  "titolo": "Greek industrial output falls 1.6% in October",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/greek-industrial-output-falls-1-6-in-october/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "terre_rare_critici",
+  "titolo": "Behind the Growing Role of Rare Earths and Critical Minerals - CME Group",
+  "fonte": "CME Group",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1lTWWcxY3g4WlpZeTFTako4eGxRa2x1ajduTVcxenRBY0pGTk40ZHJPaGVESGc2NVdPRkxMQ3FzcEQ5OTQ3TDdtZEo3cHZnS243a0tiak5qcUpBSGx1ZFdwMDhXY04wcjBma2J4c0ZuU2JEXy1fNE04SWJocXJDTGhUV1VONmRHODVueUkzRU5fY2p6UkluOWY1Wlo0NGdqSXZ0bHlKMWw0VlJ3UUw3cFdpdVM?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "terre_rare_critici",
+  "titolo": "Will China's Heavy Rare Earth Monopoly Survive as Prices Soar? - IDTechEx",
+  "fonte": "IDTechEx",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWxKVDBXdHdBZW1lVU00elJwdTlvaTdHZ0FnSnFuT1pVa2hORlF0aDFFVEpvNjFLZnd2X0RmQmdEWDhjV3hSWjlPVlltTVp0aWMwSlVzdENValhYU25xZ2xmSGxVSUJ3OGgzSFBGSVlOM3JoWjhBU3NGbkdVaTAzOTNJTktfQmtmRFAzTkQtbUR1TksxVUJqZ2hEOFpwTE9JRlhGbngtc3ZONjJfNzcxZQ?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "terre_rare_critici",
+  "titolo": "China approves first gallium shipment to US since 2023, but restrictions unchanged - Benchmark Source",
+  "fonte": "Benchmark Source",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObllsX3YtVTFzS0lDODAwM3BpNGs2NVpVamIwRE9qQU5vdEFmQ3o5bmpvcUFKTVQ2S2hEUWZSZWxINmMtX3JwTEI4blMxS0tTOVRuTVcxczI3Y3Zka0VjZWxqamhsdGs4X05XUHZITW5HdE5IbDZHbHE1SDhDdnFZQk0wSFIyV2p5MzRFYV9nWEozMVlOU0dkYndTZERESTZRR2RIdjdnLTVfejdnYjROeWZNZjlsTmNpM1pJMlZNd1VUZlc4?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "terre_rare_critici",
+  "titolo": "Volta's Springer Named in Government of Canada's G7 Critical Minerals Resilience and Production Alliance Announcement - InvestorNews",
+  "fonte": "InvestorNews",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ080Z3Fqb0x6V2xxV3Q2NWNuTk9KQmxucWI3em9KYjFpeEhJUjFXNnZBck5VYmZrRDRWaGhMSDR3REIxWUpPaTZncEFMeE5aRlB6Vm1tMVFOc1dKaU9kWWNOM3lMOGFvT0MwMkx1cHJic3ppX3ZrVVRXeXdDbjJkMEdfQnRIOVV1RDhKODBSVS14MXdVcFBic1Jwd0NQNENmTEZlWFRRNUNoMDdvYnBvYjQyZEluUEJfRmZzbmtsd01lNGtsaW16dkZyWl9FcHJ4bVBfdUlXeFBjQXNDeDVZeTJXQkQ0WUFk?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "terre_rare_critici",
+  "titolo": "Canada lands 35 deals to unlock C$15.7 billion in critical minerals",
+  "fonte": "Mining.com",
+  "url": "https://www.mining.com/canada-lands-35-deals-to-unlock-c15-7-billion-in-critical-minerals/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "terre_rare_critici",
+  "titolo": "Can India develop its rare earth industry to challenge China's grip on global supply chains? - DW.com",
+  "fonte": "DW.com",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmdhcWJ4anlieWRMVUxkWkhQVHQtNTNpZ05fbkZHRE90b3Y1SUtVSDNPRTFzSmRJUXQzc1EyV0MtNjdIXzNHUVFPRUVwdENXNnY3amxpWU5aYmVCaElwWUFRaHc3Mkhzbkd0alJEeTNmUWctUzVUSjEwUUlqcFJ3eGcyQjM2czNPWmhYa25qUlY2eGJf0gGUAUFVX3lxTE5aQUVpOGxPYlVzcWlzQWFVRWpMY1gxODh4UnZHRm5mUFlyLVpJdXBZaTJtREt1MHRIM1FEZTJqb05STzNKSndPN2plRVljTTlJYVNFZ0pIR2tKU3NxU3cxaXhmWjBXaEk4X09FQ3I2cVBPVkFMRUcwRExwdlRRZFhWZG0wT00td2QxYzJUcjRLNGJvQnk?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "agricole",
+  "titolo": "Missouri Crops Face a Split 2026 Outlook as Drought Spreads Before Harvest - AgroLatam",
+  "fonte": "AgroLatam",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWJBeHRQaUdzWTZzanE3U0dUOWltenRSQUxjREtwWHFmQk43RmdwYzRMcWxtS1FFbjVCY19CVjJnaFhzOUdCaXF6Y3diOW9ETDFvbWNMQU55Skdaa0sxeUtVNThaX2o3SlhwYkFieFl3WnhpeTl6WXhLVHVXTzVrUk1EQU5xX2FHb1hVNHNCNA?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "agricole",
+  "titolo": "Nutrien casts doubt on BHP’s Jansen potash ramp-up",
+  "fonte": "Mining.com",
+  "url": "https://www.mining.com/nutrien-casts-doubt-on-bhps-jansen-potash-ramp-up/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "agricole",
+  "titolo": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+  "fonte": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "BIMCO: Tanker freight rates reach unprecedented levels - safety4sea",
+  "fonte": "safety4sea",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0NoMi1lTm9hWVg4M3QyZmIxUWhDZGlULVVuQTlyQVQ0a3dFYmNDQW5kUG5sd2lTQVpVVkFFT0xlX3NJVm1QR2dJQmpadXUwa01uakR3WlhpMGRJYlZMaUhBQlZyUlhvMkhjZTY0S0tnZEUyN0pxSnBBRFRwLTh5ZHdKOA?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Korea to support shipping companies relocating to Busan in 2027",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/korea-to-support-shipping-companies-relocating-to-busan-in-2027/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Baltic Dry Index falls to 3273 down 84 points",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3273-down-84-points/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "BIMCO supports IMO guidance on managing ammonia effluent on board and ashore",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/bimco-supports-imo-guidance-on-managing-ammonia-effluent-on-board-and-ashore/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "India eases state refiners’ chartering of Chinese, Hong Kong ships amid Middle East war",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/india-eases-state-refiners-chartering-of-chinese-hong-kong-ships-amid-middle-east-war/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+  "fonte": "gCaptain",
+  "url": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
+  "fonte": "gCaptain",
+  "url": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands",
+  "fonte": "gCaptain",
+  "url": "https://gcaptain.com/arctic-transit-shipping-on-russias-northern-sea-route-doubles-as-container-shipping-expands/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Maersk reflags ships in U.S. ahead of January port fee deadline",
+  "fonte": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "NYC delivery bill allows 3rd-party operators, raises independent contractor status question",
+  "fonte": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Indiana trooper finds $1.5M in suspected cocaine during truck inspection",
+  "fonte": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/indiana-trooper-finds-1-5m-in-suspected-cocaine-during-truck-inspection"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Australia Post says 5.3M personal records exposed in cyberattack",
+  "fonte": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/australia-post-says-5-3m-personal-records-exposed-in-cyberattack"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Retailers raise cargo import forecast, December to be busiest on record",
+  "fonte": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Final Mile Grows Up: Why Big-and-Bulky Delivery Is Now a Test of Process and Speed",
+  "fonte": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/final-mile-grows-up-why-big-and-bulky-delivery-is-now-a-test-of-process-and-speed"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Six transportation firms file for bankruptcy as year-end nears",
+  "fonte": "FreightWaves",
+  "url": "https://www.freightwaves.com/news/six-transportation-firms-file-for-bankruptcy-as-year-end-nears"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+  "fonte": "AlJazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "How Assad weaponised sport",
+  "fonte": "AlJazeera",
+  "url": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+  "fonte": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "ChatGPT spots man is having stroke in chat about tech support",
+  "fonte": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Gatwick Airport announces £7bn investment",
+  "fonte": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+  "fonte": "gCaptain",
+  "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Navigator and Milaha line up world-first ammonia shipping pool",
+  "fonte": "Splash247",
+  "url": "https://splash247.com/navigator-and-milaha-line-up-world-first-ammonia-shipping-pool/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Bidding Announcement of 173723t Bulk Carrier “SPM SHAKTI”",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/bidding-announcement-of-173723t-bulk-carrier-spm-shakti/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "shipping_logistica",
+  "titolo": "Hanwha Ocean Wins $336 Million LNG-FSRU Order",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/hanwha-ocean-wins-336-million-lng-fsru-order/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "What data centers really do to the environment | The Vergecast｜The Verge - finance.biggo.com",
+  "fonte": "finance.biggo.com",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VZVVUSGNDWUhDTGtJU0RlaFY4bnE2eVJHSUVkZHZpb2FJN3FhbWFsMzg2UVlPTmNSMXc5M251dXcxUm1UOUZzbXRDZTRSOVo0cXl4MEZ0VVNYemlMeGZ3?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid - ET CIO",
+  "fonte": "ET CIO",
+  "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMk90ZTZKQlZXNjZRdVVsUjRvSi1ERl9XNU9BZzlwcXdTM19oVnBMck83d0ZKa2FhTklJQ0RwT3dubUkyZTJhNW1jckYxcENXclhXVlM5enJwWUlZRmZKc1lFUHhCNHBtWmpOb0J6RjdKUzZjRmt5ZXZEZ0lELW1FY2dQLUJSVTFHMnlNbkhTT3drNFk3aVRqRVFkQXRzb3BONjJaS0lyeEpYa2YyZnBDZTVtdG5Nc2drT0RSZXBGN3BEWG05eGVNQzhiQXJMTGNyQ1Qxd3hZT1BWbXdrOG9GU25nZG0zQVRIOEo3XzNveVhxMW0zQkVaVTBFT3paYi1xOVRaTWNMbWg0bE5vM005SDR2R0w1eGdsbnVWeVFGM2M?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Nvidia’s China problem: A map through the indictments",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Nvidia CEO Jensen Huang apologizes for affair, security risks in latest congressional appearance",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Caterpillar’s stock weighs down the Dow and shows that AI pressures now extend far beyond tech",
+  "fonte": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "China’s SMIC lifted by Nvidia woes but divides investors",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/business/tech/semiconductors/china-s-smic-lifted-by-nvidia-woes-but-divides-investors"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "US Congress crafts chip bills while keeping up the heat on Nvidia's Huang",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Cactus and chips is TSMC's Arizona special dish",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/techasia/cactus-and-chips-is-tsmc-s-arizona-special-dish"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Valterra profit leaps on higher prices, sees AI driving future platinum demand - Mining.com",
+  "fonte": "Mining.com",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTV9qdTJFdkJXVGgtU0U5aV9DU3JYSm9naU5LeXpkbEdqSFVSdmxwQnlkbWZKbEV3ejFtRElzWkJDaUZLd0Vqb1FCQlFHLWtldy0zRk1CcmEwSTFFc0UtSW5uTjlJYXZvN1gyVF8zLWltSWpQTWdwajRrY2pHR2pINWkyY0NXMVhUY0lQM1VCbnhRdjVZRkNGR2FEU3k3dW5FNmJiMFFBWDc?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Nvidia creates in-house intelligence team to try to beat investigative reporters to the punch",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Fractal Design Torrent 2 mid-tower case review: Larger fans, rear-connect support, and high airflow for air cooling",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/pc-components/pc-cases/fractal-design-torrent-2-mid-tower-case-review"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "AI Selloff Creates Opportunity in Uranium Stocks",
+  "fonte": "WSJ Markets",
+  "url": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "investingLive Asia-Pacific market news: AI funding strains build",
+  "fonte": "ForexLive",
+  "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Congress tries to squeeze chip export controls through year-end logjam",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "India's Assam invites Japanese supply chain investment ahead of Tata chip plant start",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/editor-s-picks/interview/india-s-assam-invites-japanese-supply-chain-investment-ahead-of-tata-chip-plant-start"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Samsung Portable SSD P7 1TB review: A bursty, good first impression",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "AI start-up MINML raises $9 million to hunt for critical minerals",
+  "fonte": "Mining.com",
+  "url": "https://www.mining.com/ai-start-up-minml-raises-9-million-to-hunt-for-critical-minerals/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "Export controls don’t work, computer chip edition - Competitive Enterprise Institute",
+  "fonte": "Competitive Enterprise Institute",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmZXdkeEhNUWZXZ3V0dU52MC1ibnBUUUNmQVMzUnk2Y3NKaXJmX3gtM1dxOGswMGdqOFJZRS1xZzZlWWZNQjlvVG80SmVlUXhFaFYzTDFIT1FJUFJiRU5wYUd3Uk10OTF1cFoxZ2FaMGd4ZmJSQ0FISw?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "ai_semiconduttori",
+  "titolo": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
+  "fonte": "gCaptain",
+  "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "German offshore wind developers warn over rescue infrastructure costs",
+  "fonte": "Splash247",
+  "url": "https://splash247.com/german-offshore-wind-developers-warn-over-rescue-infrastructure-costs/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "ASRock adds 34-inch 400Hz dual-mode and two 27-inch 240Hz QHD monitors to Phantom Gaming lineup",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/monitors/gaming-monitors/asrock-adds-34-inch-400hz-dual-mode-and-two-27-inch-240hz-qhd-monitors-to-phantom-gaming-lineup-1440p-offerings-promise-esports-performance"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Japanese rail company reveals 3D-printed earthquake-resistant railway platform",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Score a $396 discount on a 1440p gaming PC with RTX 5060 Ti 16GB and 32GB DDR5 right now",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd396-discount-on-a-1440p-gaming-pc-with-rtx-5060-ti-16gb-and-32gb-ddr5-right-now-20-core-intel-cpu-and-a-1tb-ssd-round-off-powerful-abs-machine-now-usd1-804"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes",
+  "fonte": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/pc-components/buying-used-pc-hardware-can-save-you-money-amid-rising-prices-heres-how-to-avoid-costly-mistakes"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+  "fonte": "DefenseNews",
+  "url": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Zelenskyy ‘not sure’ where Trump stands as House Democrats tease ‘fresh’ Ukraine policy",
+  "fonte": "DefenseNews",
+  "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "EU agrees new rules to quickly move troops, military kit across Europe",
+  "fonte": "DefenseNews",
+  "url": "https://www.defensenews.com/global/europe/2026/12/10/eu-agrees-new-rules-to-quickly-move-troops-military-kit-across-europe/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+  "fonte": "DefenseNews",
+  "url": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "UK selects Anduril for Apache drone wingman project",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "The US Navy has a shipbuilding problem. Here’s how to start fixing it.",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "DIA director says China making ‘deliberate effort’ to expand electronic warfare into joint ops",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/dia-director-says-china-making-deliberate-effort-to-expand-electronic-warfare-into-joint-ops/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Rheinmetall unveils mock-up of Germany’s future air defense missile vehicle",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Warren, Grassley re-up push for oversight of retired military working for foreign powers",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/warren-grassley-re-up-push-for-oversight-of-retired-military-working-for-foreign-powers/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Space Force will test space-based interceptors on orbit next year: Meink",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Super Intelligence at the edge starts with the mission, not the model",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/super-intelligence-at-the-edge-starts-with-the-mission-not-the-model/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
+  "fonte": "BreakingDefense",
+  "url": "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+  "fonte": "AlJazeera",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
+  "fonte": "AlJazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+  "fonte": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+  "fonte": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+  "fonte": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Nuova bozza condono, sanzioni per i dirigenti che non rispettano tempi su pareri",
+  "fonte": "ANSA Economia",
+  "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_422e0249-0bde-4cdb-a3bd-7d1955472cda.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+  "fonte": "gCaptain",
+  "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "EU Parliament delays ETS reform vote to January or February: spokesperson",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/rubio-warns-venezuela-opposition-against-cancelling-u-s-oil-deals/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "difesa_geopolitica",
+  "titolo": "DEFENSE METALS SELECTED AS A STRATEGIC PROJECT UNDER THE EUROPEAN UNION'S CRITICAL RAW MATERIALS ACT",
+  "fonte": "INN RareEarth",
+  "url": "https://investingnews.com/defense-metals-selected-as-a-strategic-project-under-the-european-union-s-critical-raw-materials-act/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Німецька коаліція погодила закупівлю 400 ракет Patriot для Бундесверу й України",
+  "fonte": "eurointegration.com.ua",
+  "url": "https://www.eurointegration.com.ua/news/2026/12/10/7251805/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "What the Fed rate hike means for credit cards, mortgages and savings - USA Today",
+  "fonte": "USA Today",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXlmd0dZdTBpZ0R2T0wtaGU1X2ZmNzhfeHBNOXE3c0tfOFNkUTE2LV9kMVhIOWtDRTFQZmMzeG94ZGt1VjhDYU4zRnhEcS1HRUEwSkRocGRvQngwR2hYMU0wa29PaXdUSHVpeTlQb3o2UW1NT1gxLU1ydHNnd2VTcjZsa0ZzM0tHYnVibUtZbElpdkt1cHlFZDhNX1ZDLUdmRnBWcHhqeDhQaExPWmtpSDVod1V4ZVZsM0hkNFVCdkFSQmNKNUlGLVdSUmlHQkJq?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings - CNBC",
+  "fonte": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXR3QzNvNEJ1Sm1UT0kzYWhZYWcwUlAyMllnTXBneHhEWDNlNHFRUnFHa0JXMW5UclNGaDhLRmNZWHBUVDAtMG5YWWREcXZ1SUU1bHZUTVBIcEtUSDBoWUxheW50OEFOajk5VFQwZ1J5dF9wUmY3b25aQTdOWXU4M0hSUdIBiAFBVV95cUxNQnJkZ0I2YlZmMUk5c0pvWlROa2N3MTlNNE1pMWdNY2xPdUxseTQydVVoTF9FX2ZRaDRTVy1FN3dfdkdMYkRMRDZ0QVpXNlV5d3BwTnpQc3l5aTJBZHZXeGViQ1NLR0dTSkZHZ1FseFBMMnp2cWhQU3Z6WFBHckhEQ1JTWUxyM2pw?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Why the bull market is likely to survive the Fed’s latest interest-rate hike - MarketWatch",
+  "fonte": "MarketWatch",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026 - TODAY.com",
+  "fonte": "TODAY.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbE0wWFZtbTRrdzVINk1MMEcwQmRVWVdCRW1YMFFzM3UwZG1JVlVvbzFiVVh0a2RSSEFkemZiQUI5c0Y4UnU2cUhXdGxtQ0ZZWF93aWtwY05DSFd6LW44ZjctVlh1cVdmWEZERVc4SW02Q1NZbFhnUVRvVUY4bUU5SHNrOG9Yd0Y4dVRLeHlDVHEwR1BHc0VMZWtuSVlUeVJYdzNScm1lS3RVMmM?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk",
+  "fonte": "CoinDesk",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "US initial jobless claims shows 193K vs 191K expected. Jobs market is solid.",
+  "fonte": "ForexLive",
+  "url": "https://investinglive.com/news/us-initial-jobless-claims-shows-193k-vs-191k-expected/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "US November core CPI +0.2% vs +0.2% expected",
+  "fonte": "ForexLive",
+  "url": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
+  "fonte": "ForexLive",
+  "url": "https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "What are the main events for today?",
+  "fonte": "ForexLive",
+  "url": "https://investinglive.com/news/what-are-the-main-events-for-today-104/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Germany inflation eases further in November but core prices prove sticky",
+  "fonte": "ForexLive",
+  "url": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "SNB to round off the central bank bonanza as markets struggle to find their footing",
+  "fonte": "ForexLive",
+  "url": "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+  "fonte": "Federal Reserve",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Deadly Russian air strike hits northern Ukraine shopping centre",
+  "fonte": "AlJazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+  "fonte": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "US inflation steady at 3.7% - here's what is happening with prices",
+  "fonte": "BBC Business",
+  "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Here's the inflation breakdown for November 2026 — in one chart",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+  "fonte": "CNBC Top",
+  "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
+  "fonte": "WSJ Markets",
+  "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+  "fonte": "WSJ Markets",
+  "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "A White Christmas Is the Last Thing Europe Needs",
+  "fonte": "WSJ Markets",
+  "url": "https://www.wsj.com/finance/commodities-futures/a-white-christmas-is-the-last-thing-europe-needs-29c2496d?mod=rss_markets_main"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+  "fonte": "WSJ Markets",
+  "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Borsa: Milano scivola con l'Europa e Wall street, pesano Ai e inflazione Usa",
+  "fonte": "ANSA Economia",
+  "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-milano-scivola-con-leuropa-e-wall-street-pesano-ai-e-inflazione-usa_1d8d7dcc-5d91-464f-8699-e4a9becf563f.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Borsa: l'Europa conclude in ampio ribasso, Francoforte -1,5%",
+  "fonte": "ANSA Economia",
+  "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-leuropa-conclude-in-ampio-ribasso-francoforte-15_5a5faeb2-ffa7-4653-8b1e-ec575ca1c34c.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Borsa: l'Europa peggiora con Wall Street, scivola l'euro",
+  "fonte": "ANSA Economia",
+  "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-leuropa-peggiora-con-wall-street-scivola-leuro_53f928c7-0ea4-4ec8-96f7-34b1410e8a33.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "Borsa: Milano fiacca (-0,3%) con Wall street, recupera il dollaro",
+  "fonte": "ANSA Economia",
+  "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-milano-fiacca-03-con-wall-street-recupera-il-dollaro_f1d7d82d-85f3-45a4-bbbb-bd1a37d94b37.html"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
+  "fonte": "Nikkei Asia",
+  "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "U.S. Initial Jobless Claims Edge Higher, Exceed Forecast",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/u-s-initial-jobless-claims-edge-higher-exceed-forecast/"
+ },
+ {
+  "data": "2026-12-10",
+  "categoria": "valute_fx",
+  "titolo": "U.S. consumer prices fall 0.1% on monthly basis in November amid easing gas costs",
+  "fonte": "HellenicShipping",
+  "url": "https://www.hellenicshippingnews.com/u-s-consumer-prices-fall-0-1-on-monthly-basis-in-november-amid-easing-gas-costs/"
  }
 ]
